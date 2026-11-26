@@ -1,0 +1,24 @@
+feature,description,group,type,missing
+age_at_birth,Age at birth,Demographic & reproductive,numeric/ordinal,0
+birth_order,Birth order,Demographic & reproductive,numeric/ordinal,0
+months_since_birth,Months since birth,Demographic & reproductive,numeric/ordinal,0
+hh_size,Household size,Demographic & reproductive,numeric/ordinal,0
+female_head,Female household head,Demographic & reproductive,binary,0
+in_union,Married / in union,Demographic & reproductive,binary,0
+wealth_quintile,Wealth quintile,Wealth & assets,numeric/ordinal,0
+owns_phone,Owns mobile phone,Wealth & assets,binary,0
+bank_account,Has bank account,Wealth & assets,binary,0
+working,Currently working,Wealth & assets,binary,0
+partner_secondary,Partner has secondary+,Education & media,binary,0
+newspaper,Reads newspaper,Education & media,numeric/ordinal,0
+radio,Listens to radio,Education & media,numeric/ordinal,0
+television,Watches TV,Education & media,numeric/ordinal,0
+barrier_permission,Barrier: permission,Access barriers,binary,0
+barrier_money,Barrier: money,Access barriers,binary,0
+barrier_distance,Barrier: distance,Access barriers,binary,0
+barrier_go_alone,Barrier: going alone,Access barriers,binary,0
+decides_own_health,Decides own health care,Autonomy & religion,binary,0
+education,Education,Education & media,categorical,0
+pregnancy_wanted,Pregnancy wanted,Demographic & reproductive,categorical,0
+religion,Religion,Autonomy & religion,categorical,0
+region,Region,Geography,categorical,0

@@ -1,0 +1,15 @@
+{
+  "n_analytic": 8150,
+  "n_train": 6520,
+  "n_test": 1630,
+  "completion_weighted_pct": 29.9,
+  "best_tree": "XGBoost",
+  "best_overall_cv": "Logistic Regression",
+  "test_auc": {
+    "Dummy (majority)": 0.5,
+    "LR (no class weights)": 0.6447,
+    "Logistic Regression": 0.6443,
+    "Random Forest": 0.6341,
+    "XGBoost": 0.6422
+  }
+}

@@ -1,0 +1,7 @@
+Group removed,Features,CV AUC without group,Δ AUC
+Geography,Region,0.6015,-0.0314
+Education & media,"Education, Partner has secondary+, Reads newspaper, Listens to radio, Watches TV",0.6225,-0.0104
+Wealth & assets,"Wealth quintile, Owns mobile phone, Has bank account, Currently working",0.6308,-0.0021
+Access barriers,"Barrier: permission, Barrier: money, Barrier: distance, Barrier: going alone",0.631,-0.0019
+Demographic & reproductive,"Age at birth, Birth order, Months since birth, Pregnancy wanted, Household size, Female household head, Married / in union",0.6321,-0.0008
+Autonomy & religion,"Decides own health care, Religion",0.6329,0.0

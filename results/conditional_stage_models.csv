@@ -1,0 +1,4 @@
+Stage,At risk (train),At risk (test),% dropping out here (train),XGB CV AUC,XGB test AUC,LR test AUC
+ANC,6520,1630,41.702,0.585,0.608,0.614
+Delivery,3801,950,23.231,0.653,0.673,0.672
+PNC,2918,729,32.728,0.656,0.696,0.691

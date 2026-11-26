@@ -1,0 +1,11 @@
+k,CV AUC,sd,features
+1,0.5765,0.0095,Region
+2,0.6164,0.0223,"Region, Education"
+3,0.6215,0.0234,"Region, Education, Birth order"
+5,0.6308,0.0257,"Region, Education, Birth order, Partner has secondary+, Barrier: distance"
+8,0.6365,0.0251,"Region, Education, Birth order, Partner has secondary+, Barrier: distance, Owns mobile phone, Wealth quintile, Listens to radio"
+10,0.6361,0.0262,"Region, Education, Birth order, Partner has secondary+, Barrier: distance, Owns mobile phone, Wealth quintile, Listens to radio, Reads newspaper, Age at birth"
+12,0.6347,0.0256,"Region, Education, Birth order, Partner has secondary+, Barrier: distance, Owns mobile phone, Wealth quintile, Listens to radio, Reads newspaper, Age at birth, Months since birth, Married / in union"
+15,0.6343,0.0277,"Region, Education, Birth order, Partner has secondary+, Barrier: distance, Owns mobile phone, Wealth quintile, Listens to radio, Reads newspaper, Age at birth, Months since birth, Married / in union, Watches TV, Household size, Pregnancy wanted"
+18,0.6325,0.028,"Region, Education, Birth order, Partner has secondary+, Barrier: distance, Owns mobile phone, Wealth quintile, Listens to radio, Reads newspaper, Age at birth, Months since birth, Married / in union, Watches TV, Household size, Pregnancy wanted, Barrier: money, Religion, Barrier: going alone"
+23,0.6327,0.0283,"Region, Education, Birth order, Partner has secondary+, Barrier: distance, Owns mobile phone, Wealth quintile, Listens to radio, Reads newspaper, Age at birth, Months since birth, Married / in union, Watches TV, Household size, Pregnancy wanted, Barrier: money, Religion, Barrier: going alone, Has bank account, Currently working, Decides own health care, Female household head, Barrier: permission"

@@ -1,0 +1,41 @@
+term,raw_feature,coef,odds_ratio,effect on dropout
+Region: Karamoja,region,-0.995,0.37,↓ lowers risk
+Region: Bunyoro,region,0.576,1.779,↑ raises risk
+Region: West Nile,region,-0.476,0.621,↓ lowers risk
+Region: Kigezi,region,0.445,1.56,↑ raises risk
+Education: Secondary+,education,-0.408,0.665,↓ lowers risk
+Region: Teso,region,-0.308,0.735,↓ lowers risk
+Region: Ankole,region,0.222,1.248,↑ raises risk
+Region: Tooro,region,0.219,1.245,↑ raises risk
+Birth order,birth_order,0.219,1.245,↑ raises risk
+Region: Acholi,region,-0.215,0.807,↓ lowers risk
+Region: Lango,region,-0.198,0.821,↓ lowers risk
+Region: Busoga,region,0.132,1.141,↑ raises risk
+Wealth quintile,wealth_quintile,-0.11,0.896,↓ lowers risk
+Age at birth,age_at_birth,-0.105,0.9,↓ lowers risk
+Education: Primary,education,-0.099,0.906,↓ lowers risk
+Region: Bugisu,region,0.094,1.098,↑ raises risk
+Partner has secondary+,partner_secondary,-0.084,0.92,↓ lowers risk
+Pregnancy wanted: Later,pregnancy_wanted,0.082,1.086,↑ raises risk
+Religion: Other,religion,0.078,1.081,↑ raises risk
+Barrier: distance,barrier_distance,0.077,1.08,↑ raises risk
+Reads newspaper,newspaper,-0.067,0.935,↓ lowers risk
+Region: Bukedi,region,-0.064,0.938,↓ lowers risk
+Religion: Muslim,religion,-0.063,0.939,↓ lowers risk
+Pregnancy wanted: Not at all,pregnancy_wanted,0.063,1.065,↑ raises risk
+Married / in union,in_union,-0.062,0.94,↓ lowers risk
+Listens to radio,radio,-0.055,0.946,↓ lowers risk
+Owns mobile phone,owns_phone,-0.054,0.947,↓ lowers risk
+Watches TV,television,-0.052,0.949,↓ lowers risk
+Months since birth,months_since_birth,0.039,1.04,↑ raises risk
+Region: North Buganda,region,0.038,1.038,↑ raises risk
+Has bank account,bank_account,-0.033,0.968,↓ lowers risk
+Religion: Anglican,religion,-0.032,0.968,↓ lowers risk
+Religion: Pentecostal,religion,0.03,1.03,↑ raises risk
+Household size,hh_size,0.028,1.028,↑ raises risk
+Currently working,working,-0.019,0.981,↓ lowers risk
+Barrier: money,barrier_money,0.018,1.018,↑ raises risk
+Barrier: permission,barrier_permission,-0.017,0.983,↓ lowers risk
+Barrier: going alone,barrier_go_alone,0.007,1.007,↑ raises risk
+Female household head,female_head,-0.004,0.996,↓ lowers risk
+Decides own health care,decides_own_health,0.003,1.003,↑ raises risk

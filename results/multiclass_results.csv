@@ -1,0 +1,4 @@
+Model,Accuracy,Balanced acc.,Macro F1,Macro OvR AUC
+Dummy (majority),0.417,0.25,0.147,0.5
+Multinomial LR,0.339,0.364,0.33,0.638
+Multi-class XGBoost,0.351,0.372,0.341,0.64

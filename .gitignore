@@ -1,0 +1,18 @@
+# DHS microdata is licensed to registered users and must NOT be redistributed.
+UG_2016_DHS_*/
+*.DTA
+*.dta
+*.DCT
+*.FRQ
+*.FRW
+*.MAP
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+
+# OS
+.DS_Store
+Thumbs.db

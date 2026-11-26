@@ -1,0 +1,38 @@
+variable,role,DHS label
+caseid,design,case identification
+v005,design,women's individual sample weight (6 decimals)
+v021,design,primary sampling unit
+v025,design,type of place of residence
+midx_1,outcome,index to birth history
+m14_1,outcome,number of antenatal visits during pregnancy
+m15_1,outcome,place of delivery
+m62_1,outcome,respondent's health checked before discharge
+m63_1,outcome,how long before discharging respondent health check took place
+m64_1,outcome,who checked respondent health before discharge
+m66_1,outcome,respondent's health checked after discharge/delivery at home
+m67_1,outcome,how long after discharge/delivery at home respondent health check took place
+m68_1,outcome,who checked respondent health after discharge/delivery at home
+v011,predictor source,date of birth (cmc)
+v024,predictor source,region
+v106,predictor source,highest educational level
+v130,predictor source,religion
+v136,predictor source,number of household members (listed)
+v151,predictor source,sex of household head
+v157,predictor source,frequency of reading newspaper or magazine
+v158,predictor source,frequency of listening to radio
+v159,predictor source,frequency of watching television
+v169a,predictor source,owns a mobile telephone
+v170,predictor source,has an account in a bank or other financial institution
+v190,predictor source,wealth index combined
+v467b,predictor source,getting medical help for self: getting permission to go
+v467c,predictor source,getting medical help for self: getting money needed for treatment
+v467d,predictor source,getting medical help for self: distance to health facility
+v467f,predictor source,getting medical help for self: not wanting to go alone
+v501,predictor source,current marital status
+v701,predictor source,husband/partner's education level
+v714,predictor source,respondent currently working
+v743a,predictor source,person who usually decides on respondent's health care
+bord_01,predictor source,birth order number
+b3_01,predictor source,date of birth (cmc)
+b19_01,predictor source,current age of child in months (months since birth for dead children)
+m10_1,predictor source,wanted pregnancy when became pregnant

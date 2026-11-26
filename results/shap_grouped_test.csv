@@ -1,0 +1,24 @@
+,mean|SHAP|
+Region,0.1924
+Education,0.1077
+Birth order,0.1054
+Partner has secondary+,0.0912
+Barrier: distance,0.063
+Owns mobile phone,0.0548
+Listens to radio,0.053
+Wealth quintile,0.0524
+Months since birth,0.047
+Age at birth,0.0459
+Reads newspaper,0.0437
+Married / in union,0.0331
+Watches TV,0.0278
+Household size,0.0236
+Pregnancy wanted,0.0217
+Barrier: money,0.0154
+Religion,0.0113
+Barrier: going alone,0.011
+Has bank account,0.0088
+Currently working,0.0064
+Decides own health care,0.0039
+Female household head,0.0037
+Barrier: permission,0.0003
